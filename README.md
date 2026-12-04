@@ -1,0 +1,1 @@
+ca sa da-ti run la site local, trebuie sa dati din root ngx serve, pentru ca javascriptul este in assets/js si este sub forma de clase, si daca accesati direct fisierele .html o sa zica ca nu este sigura operarea, pentru ca asa functioneaza un browser ca sa nu se face hacking 
